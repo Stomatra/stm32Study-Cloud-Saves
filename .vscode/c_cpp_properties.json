@@ -5,7 +5,9 @@
             "includePath": [
                 "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\Start",
                 "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\User",
-                "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\Library"
+                "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\Library",
+                "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\System",
+                "c:\\Projects\\1Aprojects\\stm32study\\2-1 stm32ProjectModel\\Hardware"
             ],
             "defines": [
                 "USE_STDPERIPH_DRIVER",
